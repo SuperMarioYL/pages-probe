@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="zh" data-bs-theme="auto">
+  <head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" href="https://mcpx.lei6393.com/fonts/vendor/jost/jost-v4-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://mcpx.lei6393.com/fonts/vendor/jost/jost-v4-latin-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://mcpx.lei6393.com/fonts/vendor/jost/jost-v4-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<script 
+  src="/js/color-mode.7d9843fe8d06b487f08000f3dfc783b2c283d303e738a3e80bd25a903243b9aa.js"
+  integrity="sha256-fZhD/o0GtIfwgADz38eDssKD0wPnOKPoC9JakDJDuao=">
+</script>
+
+
+<link rel="stylesheet" href="/main.85c10effeeb8b87426458eba9c06fcd8b9c9265a7e870679c1b9da285eaf443dca4f07a80affe24bcc2fa9371384d0635039ffc67495d7c7e66821274be4a3c8.css" integrity="sha512-hcEO/+64uHQmRY66nAb82LnJJlp+hwZ5wbnaKF6vRD3KTweoCv/iS8wvqTcThNBjUDn/xnSV18fmaCEnS+SjyA==" crossorigin="anonymous">
+
+<noscript><style>img.lazyload { display: none; }</style></noscript><base href="https://mcpx.lei6393.com/docs/commands/">
+
+  <link rel="canonical" href="https://mcpx.lei6393.com/docs/commands/">
+    <link rel="alternate" hreflang="x-default" href="https://mcpx.lei6393.com/docs/commands/">
+    <link rel="alternate" hreflang="zh" href="https://mcpx.lei6393.com/docs/commands/">
+    <link rel="alternate" hreflang="en" href="https://mcpx.lei6393.com/en/docs/commands/">
+
+
+<title>命令参考  |  mcpx</title>
+<meta name="description" content="本地、无账号的 MCP 跨客户端安装器——探测客户端、备份配置、幂等写入、握手验证">
+
+
+    
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    
+      <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    
+      <link
+        rel="apple-touch-icon"
+        href="/apple-touch-icon.png"
+        sizes="180x180"
+        type="image/png"
+      >
+      <link
+        rel="icon"
+        href="/favicon-192x192.png"
+        sizes="192x192"
+        type="image/png"
+      >
+      <link
+        rel="icon"
+        href="/favicon-512x512.png"
+        sizes="512x512"
+        type="image/png"
+      >
+<link rel="manifest" href="/manifest.webmanifest">
+
+<meta property="og:url" content="https://mcpx.lei6393.com/docs/commands/">
+  <meta property="og:site_name" content="mcpx">
+  <meta property="og:title" content="命令参考">
+  <meta property="og:description" content="本地、无账号的 MCP 跨客户端安装器——探测客户端、备份配置、幂等写入、握手验证">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="docs">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="命令参考">
+  <meta name="twitter:description" content="本地、无账号的 MCP 跨客户端安装器——探测客户端、备份配置、幂等写入、握手验证">
+
+    
+    <script type="application/ld+json">
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+     {
+       "@type": "ListItem",
+       "item": "https://mcpx.lei6393.com/",
+       "name": "Mcpx",
+       "position": 1
+     },
+     {
+       "@type": "ListItem",
+       "item": "https://mcpx.lei6393.com/docs/",
+       "name": "文档",
+       "position": 2
+     },
+     {
+       "@type": "ListItem",
+       "name": "命令参考",
+       "position": 3
+     }
+   ]
+ }
+</script>
+
+
+
+
+<meta name="google-site-verification" content="AKwgEpVubW0iVPeZN2RkopUMJbx4K-Yy8aWwCZq-T34" />
+<meta name="baidu-site-verification" content="codeva-E3148CbKk3" />
+
+</head>
+
+  
+  <body class="single section docs" data-bs-spy="scroll" data-bs-target="#toc" data-bs-root-margin="0px 0px -60%" data-bs-smooth-scroll="true" tabindex="0">
+    <div class="sticky-top">
+<header class="navbar navbar-expand-lg">
+  <div class="container-lg">
+  
+    <a class="navbar-brand me-auto me-lg-3" href="/">mcpx</a>
+
+    
+    
+    <button type="button" id="searchToggleMobile" class="btn btn-link nav-link mx-2 d-lg-none" aria-label="Search website">
+      <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+        <circle cx="10" cy="10" r="7"></circle>
+        <line x1="21" y1="21" x2="15" y2="15"></line>
+      </svg>
+    </button>
+    
+    <button class="btn btn-link d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavSection" aria-controls="offcanvasNavSection" aria-label="Open section navigation menu">
+      <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-dots-vertical" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+        <path d="M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path>
+        <path d="M12 19m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path>
+        <path d="M12 5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path>
+      </svg>
+    </button>
+    <div class="offcanvas offcanvas-start d-lg-none" tabindex="-1" id="offcanvasNavSection" aria-labelledby="offcanvasNavSectionLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavSectionLabel">Docs</h5>
+        <button type="button" class="btn btn-link nav-link p-0 ms-auto" data-bs-dismiss="offcanvas" aria-label="Close">
+          <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-x" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <path d="M18 6l-12 12"></path>
+            <path d="M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="offcanvas-body">
+        <aside class="doks-sidebar mt-n3">
+          <nav id="doks-docs-nav" aria-label="Tertiary navigation">
+            
+  
+    
+<nav class="section-nav docs-links">
+  <ul class="list-unstyled">
+
+  <li class="active" >
+      <a aria-current="page" href="/docs/commands/">命令参考</a>
+  </li>
+  </ul>
+</nav>
+
+  
+
+          </nav>
+        </aside>
+      </div>
+    </div>
+    
+    <button class="btn btn-link nav-link mx-2 order-3 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavMain" aria-controls="offcanvasNavMain" aria-label="Open main navigation menu">
+      <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-menu" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+        <line x1="4" y1="8" x2="20" y2="8"></line>
+        <line x1="4" y1="16" x2="20" y2="16"></line>
+      </svg>
+    </button>
+
+    
+    <div class="offcanvas offcanvas-end h-auto" tabindex="-1" id="offcanvasNavMain" aria-labelledby="offcanvasNavMainLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavMainLabel">mcpx</h5>
+        <button type="button" class="btn btn-link nav-link p-0 ms-auto" data-bs-dismiss="offcanvas" aria-label="Close">
+          <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-x" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <path d="M18 6l-12 12"></path>
+            <path d="M6 6l12 12"></path>
+         </svg>
+        </button>
+      </div>
+      
+      <div class="offcanvas-body d-flex flex-column flex-lg-row justify-content-between">
+        <ul class="navbar-nav flex-grow-1"><li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/#demo">效果演示</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/#problem">它解决什么</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/#quickstart">快速开始</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/#how">工作原理</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/#clients">客户端适配</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/#faq">常见问题</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="https://mcpx.lei6393.com/docs/commands/" aria-current="true">命令参考</a>
+              </li>
+            </ul>
+
+        
+        
+        <button type="button" id="searchToggleDesktop" class="btn btn-link nav-link p-2 d-none d-lg-block" aria-label="Search website">
+          <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <circle cx="10" cy="10" r="7"></circle>
+            <line x1="21" y1="21" x2="15" y2="15"></line>
+          </svg>
+        </button>
+        
+        <div class="dropdown mt-1 order-lg-2">
+          <button class="btn btn-dropdown dropdown-toggle" id="doks-languages" data-bs-toggle="dropdown" aria-expanded="false" data-bs-display="static">
+            <span class="dropdown-caret">
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-language" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                <path d="M4 5h7"></path>
+                <path d="M9 3v2c0 4.418 -2.239 8 -5 8"></path>
+                <path d="M5 9c0 2.144 2.952 3.908 6.7 4"></path>
+                <path d="M12 20l4 -9l4 9"></path>
+                <path d="M19.1 18h-6.2"></path>
+              </svg>
+              <span id="doks-language-current">中文</span>
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-chevron-down" width="24" height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                <path d="M6 9l6 6l6 -6"></path>
+              </svg>
+            </span>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-lg-end me-lg-2 shadow rounded border-0" aria-labelledby="doks-languages">
+
+            <li><span class="dropdown-item current" aria-current="true">中文</span></li>
+
+            <li><hr class="dropdown-divider"></li>
+
+            
+              <li><a class="dropdown-item " rel="alternate" href="/en/docs/commands/" hreflang="en" lang="en">English</a></li>
+            
+              
+          </ul>
+        </div>
+        
+        
+        <button id="buttonColorMode" class="btn btn-link nav-link mt-3 mt-lg-0 p-0 ms-lg-2 me-lg-1" type="button" aria-label="Toggle theme">
+          <svg data-bs-theme-value="dark" xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-moon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"></path>
+          </svg>
+          <svg data-bs-theme-value="light" xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-sun" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0m-5 0h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"></path>
+          </svg>
+        </button>
+        
+        <ul id="socialMenu" class="nav flex-row order-lg-4">
+          <li class="nav-item">
+              <a class="nav-link social-link" href="https://github.com/SuperMarioYL/mcpx"><svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-github" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5"></path></svg><small class="ms-2 visually-hidden">GitHub</small></a>
+            </li>
+          </ul>
+        
+        </div>
+    </div>
+
+    
+    </div>
+</header>
+</div>
+
+<div class="modal" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-fullscreen-md-down">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title fs-5 visually-hidden" id="searchModalLabel"></h2>
+        <button type="button" class="btn-close visually-hidden" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="search-input flex-grow-1 d-none">
+          <form id="search-form" class="search-form" action="#" method="post" accept-charset="UTF-8" role="search">
+            <label for="query" class="visually-hidden"></label>
+            <div class="d-flex">
+              <input type="search" id="query" name="query" class="search-text form-control form-control-lg" placeholder="" aria-label="" maxlength="128" autocomplete="off">
+              <button type="button" class="btn btn-link text-decoration-none px-0 ms-3 d-md-none" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p class="search-loading status message d-none mt-3 text-center"></p>
+        <p class="search-no-recent message d-none mt-3 text-center"></p>
+        <p class="search-no-results message d-none mt-3 text-center"> for "<strong><span class="query-no-results">Query here</span></strong>"</p>
+        <div id="searchResults" class="search-results"></div>
+        <template>
+          <article class="search-result list-view">
+            <div class="card my-3">
+              <div class="card-body">
+                <header>
+                  <h2 class="h5 title title-submitted mb-0"><a class="stretched-link text-decoration-none text-reset" href="#">Title here</a></h2>
+                  <div class="submitted d-none"><time class="created-date" datetime="1970-01-01T08:00:00&#43;08:00">1970-01-01T08:00:00&#43;08:00</time></div>
+                </header>
+                <div class="content">Summary here</div>
+              </div>
+            </div>
+          </article>
+        </template>
+      </div>
+      <div class="modal-footer">
+        <ul class="list-inline me-auto d-none d-md-block">
+          <li class="list-inline-item"><kbd class="me-2"><svg width="15" height="15" aria-label="Enter key" role="img"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"><path d="M12 3.53088v3c0 1-1 2-2 2H4M7 11.53088l-3-3 3-3"></path></g></svg></kbd><span class="DocSearch-Label">to select</span></li>
+          <li class="list-inline-item"><kbd class="me-2"><svg width="15" height="15" aria-label="Arrow down" role="img"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"><path d="M7.5 3.5v8M10.5 8.5l-3 3-3-3"></path></g></svg></kbd><kbd class="me-2"><svg width="15" height="15" aria-label="Arrow up" role="img"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"><path d="M7.5 11.5v-8M10.5 6.5l-3-3-3 3"></path></g></svg></kbd><span class="DocSearch-Label">to navigate</span></li>
+          <li class="list-inline-item"><kbd class="me-2"><svg width="15" height="15" aria-label="Escape key" role="img"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"><path d="M13.6167 8.936c-.1065.3583-.6883.962-1.4875.962-.7993 0-1.653-.9165-1.653-2.1258v-.5678c0-1.2548.7896-2.1016 1.653-2.1016.8634 0 1.3601.4778 1.4875 1.0724M9 6c-.1352-.4735-.7506-.9219-1.46-.8972-.7092.0246-1.344.57-1.344 1.2166s.4198.8812 1.3445.9805C8.465 7.3992 8.968 7.9337 9 8.5c.032.5663-.454 1.398-1.4595 1.398C6.6593 9.898 6 9 5.963 8.4851m-1.4748.5368c-.2635.5941-.8099.876-1.5443.876s-1.7073-.6248-1.7073-2.204v-.4603c0-1.0416.721-2.131 1.7073-2.131.9864 0 1.6425 1.031 1.5443 2.2492h-2.956"></path></g></svg></kbd><span class="DocSearch-Label">to close</span></li>
+        </ul>
+        <p class="d-md-none">Search by <a class="text-decoration-none" href="https://github.com/nextapps-de/flexsearch">FlexSearch</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <div class="wrap container-lg" role="document">
+      <div class="content">
+      
+        
+	<div class="row flex-xl-nowrap">
+		<div class="col-lg-5 col-xl-4 docs-sidebar d-none d-lg-block">
+			
+  
+    
+<nav class="section-nav docs-links">
+  <ul class="list-unstyled">
+
+  <li class="active" >
+      <a aria-current="page" href="/docs/commands/">命令参考</a>
+  </li>
+  </ul>
+</nav>
+
+  
+
+		</div>
+		
+		<nav class="docs-toc d-none d-xl-block col-xl-3" aria-label="Secondary navigation">
+			<div class="page-links">
+  <h3></h3>
+    <nav id="toc">
+  <ul>
+    <li><a href="#全局-flag所有子命令可用">全局 flag（所有子命令可用）</a></li>
+    <li><a href="#mcpx-add">mcpx add</a></li>
+    <li><a href="#mcpx-list">mcpx list</a></li>
+    <li><a href="#mcpx-remove">mcpx remove</a></li>
+    <li><a href="#mcpx-catalog">mcpx catalog</a></li>
+    <li><a href="#环境变量与退出码">环境变量与退出码</a></li>
+  </ul>
+</nav>
+</div>
+
+		</nav>
+		<main class="docs-content col-lg-11 col-xl-9 mx-xl-auto">
+		<nav class="toc-mobile toc-mobile-sticky d-xl-none" aria-label="Quaternary navigation">
+				<details>
+    <summary></summary>
+    <div class="page-links">
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#全局-flag所有子命令可用">全局 flag（所有子命令可用）</a></li>
+    <li><a href="#mcpx-add">mcpx add</a></li>
+    <li><a href="#mcpx-list">mcpx list</a></li>
+    <li><a href="#mcpx-remove">mcpx remove</a></li>
+    <li><a href="#mcpx-catalog">mcpx catalog</a></li>
+    <li><a href="#环境变量与退出码">环境变量与退出码</a></li>
+  </ul>
+</nav>
+    </div>
+  </details>
+
+			</nav>
+			
+			<div class="page-header d-flex flex-row justify-content-between align-items-start">
+				<div>
+					<h1>命令参考</h1>
+					
+				</div>
+				</div>
+			
+
+
+<div class="expressive-code">
+  <figure class="frame not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">mcpx &lt;command&gt; [flags]</span></span></code></pre></div>
+  </figure>
+</div>
+<table>
+  <thead>
+      <tr>
+          <th>命令</th>
+          <th>作用</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>mcpx add &lt;server&gt;</code></td>
+          <td>把一个 MCP server 安装进每个探测到的客户端（备份 → 幂等写入 → 握手验证）</td>
+      </tr>
+      <tr>
+          <td><code>mcpx list</code></td>
+          <td>显示探测到的客户端及各自已安装的 MCP server</td>
+      </tr>
+      <tr>
+          <td><code>mcpx remove &lt;server&gt;</code></td>
+          <td>从每个客户端删除该 server 条目（别名 <code>rm</code>，删除前先备份）</td>
+      </tr>
+      <tr>
+          <td><code>mcpx catalog</code></td>
+          <td>列出可直接按名字安装的内置 server</td>
+      </tr>
+  </tbody>
+</table>
+<h2 id="全局-flag所有子命令可用">全局 flag（所有子命令可用）<a href="#全局-flag所有子命令可用" class="anchor" aria-hidden="true">#</a> </h2>
+<table>
+  <thead>
+      <tr>
+          <th>Flag</th>
+          <th>说明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>--clients &lt;id1,id2&gt;</code></td>
+          <td>限制操作到指定客户端子集，可选 id：<code>claude-code</code>、<code>claude-desktop</code>、<code>codex</code>、<code>cursor</code></td>
+      </tr>
+      <tr>
+          <td><code>--dry-run</code></td>
+          <td>只显示将要发生的变化，不写任何文件、不备份、不跑握手</td>
+      </tr>
+      <tr>
+          <td><code>--yes</code> / <code>-y</code></td>
+          <td>跳过写入/删除前的确认提示（脚本与 CI 场景）</td>
+      </tr>
+      <tr>
+          <td><code>--version</code> / <code>-v</code></td>
+          <td>打印版本号</td>
+      </tr>
+      <tr>
+          <td><code>--help</code> / <code>-h</code></td>
+          <td>帮助</td>
+      </tr>
+  </tbody>
+</table>
+<h2 id="mcpx-add">mcpx add<a href="#mcpx-add" class="anchor" aria-hidden="true">#</a> </h2>
+
+
+
+<div class="expressive-code">
+  <figure class="frame not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">mcpx add &lt;server&gt; [--command &lt;bin&gt;] [--args &#39;&lt;a b c&gt;&#39;] [--env K=V ...]</span></span></code></pre></div>
+  </figure>
+</div>
+<p><code>&lt;server&gt;</code> 是内置目录里的名字，或你自定义的条目名。行为要点：</p>
+<ul>
+<li>内置 server（见下方 catalog）直接按名字装：<code>mcpx add filesystem</code>；</li>
+<li>不在目录里的 server 走 from-spec 路径：必须给 <code>--command</code>，<code>--args</code> 与 <code>--env</code> 可选；<code>--command</code> 同时会覆盖同名内置条目；</li>
+<li>写入前打印确认提示 <code>Write &quot;&lt;server&gt;&quot; into N client(s)? [y/N]</code>（<code>--yes</code> / <code>--dry-run</code> 跳过）；</li>
+<li>每个客户端独立报告：写入结果（<code>backup → write → merged</code> / <code>already up to date (idempotent no-op)</code>）+ 握手结果（OK / WARN / FAIL）；</li>
+<li>重复执行同一条 <code>add</code> 是稳定 no-op：不改文件、不新增备份，但握手会重新验证。</li>
+</ul>
+<table>
+  <thead>
+      <tr>
+          <th>Flag</th>
+          <th>说明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>--command &lt;bin&gt;</code></td>
+          <td>server 的可执行程序（安装目录外的 server 时必填），如 <code>npx</code>、<code>uvx</code>、绝对路径</td>
+      </tr>
+      <tr>
+          <td><code>--args '&lt;a b c&gt;'</code></td>
+          <td>server 参数，空格分隔；支持引号包裹含空格的参数（<code>'a &quot;b c&quot; d'</code>）；不含空格时也接受逗号分隔（<code>'-y,pkg,.'</code>）</td>
+      </tr>
+      <tr>
+          <td><code>--env K=V</code></td>
+          <td>传给 server 进程的环境变量，可重复多次；会写进客户端配置的 <code>env</code> 字段并在握手时生效</td>
+      </tr>
+  </tbody>
+</table>
+
+
+
+<div class="expressive-code">
+  <figure class="frame is-terminal not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">mcpx add filesystem
+</span></span><span class="line"><span class="cl">mcpx add mytool --command npx --args <span class="s1">&#39;-y my-mcp-server&#39;</span> --env <span class="nv">TOKEN</span><span class="o">=</span>abc
+</span></span><span class="line"><span class="cl">mcpx add filesystem --clients claude-code,codex --dry-run</span></span></code></pre></div>
+  </figure>
+</div>
+<h2 id="mcpx-list">mcpx list<a href="#mcpx-list" class="anchor" aria-hidden="true">#</a> </h2>
+
+
+
+<div class="expressive-code">
+  <figure class="frame not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">mcpx list</span></span></code></pre></div>
+  </figure>
+</div>
+<p>先打印探测摘要（哪些客户端命中、哪些没检测到、哪些被跳过及原因），然后按客户端分组列出：配置文件路径 + 每个已安装 server 的名字与完整启动命令行。没有任何 server 的客户端显示 <code>(no MCP servers)</code>。</p>
+<h2 id="mcpx-remove">mcpx remove<a href="#mcpx-remove" class="anchor" aria-hidden="true">#</a> </h2>
+
+
+
+<div class="expressive-code">
+  <figure class="frame not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">mcpx remove &lt;server&gt;    # 别名: mcpx rm &lt;server&gt;</span></span></code></pre></div>
+  </figure>
+</div>
+<ul>
+<li>从每个探测到的客户端里删除名为 <code>&lt;server&gt;</code> 的条目，删除前对每个将被修改的文件先做时间戳备份；</li>
+<li>只删这一个条目——其它 server、其它配置键原样保留；</li>
+<li>客户端里本来就没有该条目时显示 <code>not present (skipped)</code>，不算错误；</li>
+<li>同样支持 <code>--dry-run</code>（显示 <code>would remove</code>）与 <code>--yes</code>。</li>
+</ul>
+<h2 id="mcpx-catalog">mcpx catalog<a href="#mcpx-catalog" class="anchor" aria-hidden="true">#</a> </h2>
+
+
+
+<div class="expressive-code">
+  <figure class="frame not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">mcpx catalog</span></span></code></pre></div>
+  </figure>
+</div>
+<p>列出内置 server 目录。内置目录只记录<strong>启动命令</strong>——mcpx 不负责安装底层包，<code>npx</code> / <code>uvx</code> 会在 server 首次运行时自动拉取：</p>
+<table>
+  <thead>
+      <tr>
+          <th>名字</th>
+          <th>说明</th>
+          <th>启动命令</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><code>everything</code></td>
+          <td>覆盖全部 MCP 特性的参考 server（测试用）</td>
+          <td><code>npx -y @modelcontextprotocol/server-everything</code></td>
+      </tr>
+      <tr>
+          <td><code>fetch</code></td>
+          <td>抓取网页并转为 Markdown</td>
+          <td><code>uvx mcp-server-fetch</code></td>
+      </tr>
+      <tr>
+          <td><code>filesystem</code></td>
+          <td>本地文件系统读写（限定根目录）</td>
+          <td><code>npx -y @modelcontextprotocol/server-filesystem .</code></td>
+      </tr>
+      <tr>
+          <td><code>git</code></td>
+          <td>Git 仓库操作（log / diff / status / blame）</td>
+          <td><code>uvx mcp-server-git</code></td>
+      </tr>
+      <tr>
+          <td><code>memory</code></td>
+          <td>知识图谱记忆存储</td>
+          <td><code>npx -y @modelcontextprotocol/server-memory</code></td>
+      </tr>
+      <tr>
+          <td><code>sequential-thinking</code></td>
+          <td>结构化分步推理草稿板</td>
+          <td><code>npx -y @modelcontextprotocol/server-sequential-thinking</code></td>
+      </tr>
+      <tr>
+          <td><code>sqlite</code></td>
+          <td>查询本地 SQLite 数据库</td>
+          <td><code>uvx mcp-server-sqlite --db-path ./data.db</code></td>
+      </tr>
+      <tr>
+          <td><code>time</code></td>
+          <td>时间与时区换算工具</td>
+          <td><code>uvx mcp-server-time</code></td>
+      </tr>
+  </tbody>
+</table>
+<p>目录之外的任何 server：<code>mcpx add &lt;name&gt; --command &lt;bin&gt; --args '&lt;a b c&gt;' --env K=V</code>。</p>
+<h2 id="环境变量与退出码">环境变量与退出码<a href="#环境变量与退出码" class="anchor" aria-hidden="true">#</a> </h2>
+<ul>
+<li>mcpx 自身只依赖<strong>用户主目录</strong>来解析各客户端配置路径；Windows 上额外读取 <code>APPDATA</code> 定位 Claude Desktop 配置。</li>
+<li>通过 <code>--env</code> 传入的变量属于目标 server：既写进客户端配置的 <code>env</code> 字段，也在握手启动 server 进程时注入。</li>
+<li>输出颜色在非终端环境（管道 / CI）自动关闭。</li>
+<li>退出码：成功为 <code>0</code>；任何错误打印到 stderr 并以非零码退出。</li>
+</ul>
+
+			<div class="page-footer-meta d-flex flex-column flex-md-row justify-content-between">
+				</div>
+			
+			
+		</main>
+		
+	</div>
+
+      
+      </div>
+    </div>
+    
+    
+    <footer class="footer text-muted">
+  <div class="container-lg">
+    <div class="row">
+      <div class="col-lg-8 text-lg-start">
+        <ul class="list-inline">
+          
+        </ul>
+      </div>
+      <div class="col-lg-8 text-lg-end">
+        <ul class="list-inline">
+          <li class="list-inline-item"><a class="text-muted" href="https://github.com/SuperMarioYL/mcpx">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <script async
+  src="/js/bootstrap.e4fcad8bd36ade79b65b328fc7b4e4cb8b08dc4771748ede1ef7f51143e7e80e.js"
+  integrity="sha256-5Pyti9Nq3nm2WzKPx7Tky4sI3EdxdI7eHvf1EUPn6A4=">
+</script>
+
+
+<script async
+  src="/js/app.bcecfde5703b56c7ea40c3f74450ecae5ca4bfa0970e608bc5edf66eeb79ad27.js"
+  integrity="sha256-vOz95XA7VsfqQMP3RFDsrlykv6CXDmCLxe32but5rSc=">
+</script>
+
+<script async
+  src="/js/flexsearch.113b7edaabeb04644a4b0da964854226f135a5e10d3341884f25bd0ad1ee4def.js"
+  integrity="sha256-ETt&#43;2qvrBGRKSw2pZIVCJvE1peENM0GITyW9CtHuTe8=">
+</script>
+<script async
+  src="/js/search-modal.96e662d8f691fe25c859a3437074b485f2d7bed0bca612725028c6cf4322e2f2.js"
+  integrity="sha256-luZi2PaR/iXIWaNDcHS0hfLXvtC8phJyUCjGz0Mi4vI=">
+</script>
+
+
+    
+  </body>
+</html>

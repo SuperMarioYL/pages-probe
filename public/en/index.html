@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+  <head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" href="https://mcpx.lei6393.com/fonts/vendor/jost/jost-v4-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://mcpx.lei6393.com/fonts/vendor/jost/jost-v4-latin-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://mcpx.lei6393.com/fonts/vendor/jost/jost-v4-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<script 
+  src="/js/color-mode.7d9843fe8d06b487f08000f3dfc783b2c283d303e738a3e80bd25a903243b9aa.js"
+  integrity="sha256-fZhD/o0GtIfwgADz38eDssKD0wPnOKPoC9JakDJDuao=">
+</script>
+
+
+<link rel="stylesheet" href="/main.85c10effeeb8b87426458eba9c06fcd8b9c9265a7e870679c1b9da285eaf443dca4f07a80affe24bcc2fa9371384d0635039ffc67495d7c7e66821274be4a3c8.css" integrity="sha512-hcEO/+64uHQmRY66nAb82LnJJlp+hwZ5wbnaKF6vRD3KTweoCv/iS8wvqTcThNBjUDn/xnSV18fmaCEnS+SjyA==" crossorigin="anonymous">
+
+<noscript><style>img.lazyload { display: none; }</style></noscript><base href="https://mcpx.lei6393.com/en/">
+
+  <link rel="canonical" href="https://mcpx.lei6393.com/en/">
+    <link rel="alternate" hreflang="x-default" href="https://mcpx.lei6393.com/">
+    <link rel="alternate" hreflang="zh" href="https://mcpx.lei6393.com/">
+    <link rel="alternate" hreflang="en" href="https://mcpx.lei6393.com/en/">
+
+  <link rel="alternate" type="application/rss+xml" href="https://mcpx.lei6393.com/en/index.xml" title="mcpx">
+
+<title>mcpx  |  mcpx</title>
+<meta name="description" content="A local, no-account, cross-client MCP installer — detect clients, back up configs, merge idempotently, verify with a handshake">
+
+
+    
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    
+      <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    
+      <link
+        rel="apple-touch-icon"
+        href="/apple-touch-icon.png"
+        sizes="180x180"
+        type="image/png"
+      >
+      <link
+        rel="icon"
+        href="/favicon-192x192.png"
+        sizes="192x192"
+        type="image/png"
+      >
+      <link
+        rel="icon"
+        href="/favicon-512x512.png"
+        sizes="512x512"
+        type="image/png"
+      >
+<link rel="manifest" href="/manifest.webmanifest">
+
+<meta property="og:url" content="https://mcpx.lei6393.com/en/">
+  <meta property="og:site_name" content="mcpx">
+  <meta property="og:title" content="mcpx">
+  <meta property="og:description" content="A local, no-account, cross-client MCP installer — detect clients, back up configs, merge idempotently, verify with a handshake">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="mcpx">
+  <meta name="twitter:description" content="A local, no-account, cross-client MCP installer — detect clients, back up configs, merge idempotently, verify with a handshake">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "url": "https://mcpx.lei6393.com/",
+      "name": "mcpx",
+      "description": "A local, no-account, cross-client MCP installer — detect clients, back up configs, merge idempotently, verify with a handshake"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "url": "https://mcpx.lei6393.com/",
+      "name": "mcpx",
+      "sameAs": [
+        "https://github.com/SuperMarioYL/mcpx"
+      ],
+      "logo": {
+        "@id": "https://mcpx.lei6393.com/favicon-512x512.png"
+      }
+    }
+  ]
+}
+</script>
+
+
+
+
+<meta name="google-site-verification" content="AKwgEpVubW0iVPeZN2RkopUMJbx4K-Yy8aWwCZq-T34" />
+<meta name="baidu-site-verification" content="codeva-E3148CbKk3" />
+
+</head>
+
+  
+  <body class="single home" data-bs-spy="scroll" data-bs-target="#toc" data-bs-root-margin="0px 0px -60%" data-bs-smooth-scroll="true" tabindex="0">
+    <div class="sticky-top">
+<header class="navbar navbar-expand-lg">
+  <div class="container-lg">
+  
+    <a class="navbar-brand me-auto me-lg-3" href="/en/">mcpx</a>
+
+    
+    
+    <button type="button" id="searchToggleMobile" class="btn btn-link nav-link mx-2 d-lg-none" aria-label="Search website">
+      <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+        <circle cx="10" cy="10" r="7"></circle>
+        <line x1="21" y1="21" x2="15" y2="15"></line>
+      </svg>
+    </button>
+    
+    
+    <button class="btn btn-link nav-link mx-2 order-3 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavMain" aria-controls="offcanvasNavMain" aria-label="Open main navigation menu">
+      <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-menu" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+        <line x1="4" y1="8" x2="20" y2="8"></line>
+        <line x1="4" y1="16" x2="20" y2="16"></line>
+      </svg>
+    </button>
+
+    
+    <div class="offcanvas offcanvas-end h-auto" tabindex="-1" id="offcanvasNavMain" aria-labelledby="offcanvasNavMainLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavMainLabel">mcpx</h5>
+        <button type="button" class="btn btn-link nav-link p-0 ms-auto" data-bs-dismiss="offcanvas" aria-label="Close">
+          <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-x" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <path d="M18 6l-12 12"></path>
+            <path d="M6 6l12 12"></path>
+         </svg>
+        </button>
+      </div>
+      
+      <div class="offcanvas-body d-flex flex-column flex-lg-row justify-content-between">
+        <ul class="navbar-nav flex-grow-1"><li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/en/#demo">Demo</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/en/#problem">What It Solves</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/en/#quickstart">Quickstart</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/en/#how">How It Works</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/en/#clients">Client Adapters</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/en/#faq">FAQ</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/en/docs/commands/">Command Reference</a>
+              </li>
+            </ul>
+
+        
+        
+        <button type="button" id="searchToggleDesktop" class="btn btn-link nav-link p-2 d-none d-lg-block" aria-label="Search website">
+          <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <circle cx="10" cy="10" r="7"></circle>
+            <line x1="21" y1="21" x2="15" y2="15"></line>
+          </svg>
+        </button>
+        
+        <div class="dropdown mt-1 order-lg-2">
+          <button class="btn btn-dropdown dropdown-toggle" id="doks-languages" data-bs-toggle="dropdown" aria-expanded="false" data-bs-display="static">
+            <span class="dropdown-caret">
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-language" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                <path d="M4 5h7"></path>
+                <path d="M9 3v2c0 4.418 -2.239 8 -5 8"></path>
+                <path d="M5 9c0 2.144 2.952 3.908 6.7 4"></path>
+                <path d="M12 20l4 -9l4 9"></path>
+                <path d="M19.1 18h-6.2"></path>
+              </svg>
+              <span id="doks-language-current">English</span>
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-chevron-down" width="24" height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                <path d="M6 9l6 6l6 -6"></path>
+              </svg>
+            </span>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-lg-end me-lg-2 shadow rounded border-0" aria-labelledby="doks-languages">
+
+            <li><span class="dropdown-item current" aria-current="true">English</span></li>
+
+            <li><hr class="dropdown-divider"></li>
+
+            
+              <li><a class="dropdown-item " rel="alternate" href="/" hreflang="zh" lang="zh">中文</a></li>
+            
+              
+          </ul>
+        </div>
+        
+        
+        <button id="buttonColorMode" class="btn btn-link nav-link mt-3 mt-lg-0 p-0 ms-lg-2 me-lg-1" type="button" aria-label="Toggle theme">
+          <svg data-bs-theme-value="dark" xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-moon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"></path>
+          </svg>
+          <svg data-bs-theme-value="light" xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-sun" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0m-5 0h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"></path>
+          </svg>
+        </button>
+        
+        <ul id="socialMenu" class="nav flex-row order-lg-4">
+          <li class="nav-item">
+              <a class="nav-link social-link" href="https://github.com/SuperMarioYL/mcpx"><svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-github" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5"></path></svg><small class="ms-2 visually-hidden">GitHub</small></a>
+            </li>
+          </ul>
+        
+        </div>
+    </div>
+
+    
+    </div>
+</header>
+</div>
+
+<div class="modal" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-fullscreen-md-down">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title fs-5 visually-hidden" id="searchModalLabel">Search</h2>
+        <button type="button" class="btn-close visually-hidden" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="search-input flex-grow-1 d-none">
+          <form id="search-form" class="search-form" action="#" method="post" accept-charset="UTF-8" role="search">
+            <label for="query" class="visually-hidden">Search</label>
+            <div class="d-flex">
+              <input type="search" id="query" name="query" class="search-text form-control form-control-lg" placeholder="Search" aria-label="Search" maxlength="128" autocomplete="off">
+              <button type="button" class="btn btn-link text-decoration-none px-0 ms-3 d-md-none" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p class="search-loading status message d-none mt-3 text-center">Loading search index…</p>
+        <p class="search-no-recent message d-none mt-3 text-center">No recent searches</p>
+        <p class="search-no-results message d-none mt-3 text-center">No results for "<strong><span class="query-no-results">Query here</span></strong>"</p>
+        <div id="searchResults" class="search-results"></div>
+        <template>
+          <article class="search-result list-view">
+            <div class="card my-3">
+              <div class="card-body">
+                <header>
+                  <h2 class="h5 title title-submitted mb-0"><a class="stretched-link text-decoration-none text-reset" href="#">Title here</a></h2>
+                  <div class="submitted d-none"><time class="created-date" datetime="1970-01-01T08:00:00&#43;08:00">1970-01-01T08:00:00&#43;08:00</time></div>
+                </header>
+                <div class="content">Summary here</div>
+              </div>
+            </div>
+          </article>
+        </template>
+      </div>
+      <div class="modal-footer">
+        <ul class="list-inline me-auto d-none d-md-block">
+          <li class="list-inline-item"><kbd class="me-2"><svg width="15" height="15" aria-label="Enter key" role="img"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"><path d="M12 3.53088v3c0 1-1 2-2 2H4M7 11.53088l-3-3 3-3"></path></g></svg></kbd><span class="DocSearch-Label">to select</span></li>
+          <li class="list-inline-item"><kbd class="me-2"><svg width="15" height="15" aria-label="Arrow down" role="img"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"><path d="M7.5 3.5v8M10.5 8.5l-3 3-3-3"></path></g></svg></kbd><kbd class="me-2"><svg width="15" height="15" aria-label="Arrow up" role="img"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"><path d="M7.5 11.5v-8M10.5 6.5l-3-3-3 3"></path></g></svg></kbd><span class="DocSearch-Label">to navigate</span></li>
+          <li class="list-inline-item"><kbd class="me-2"><svg width="15" height="15" aria-label="Escape key" role="img"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"><path d="M13.6167 8.936c-.1065.3583-.6883.962-1.4875.962-.7993 0-1.653-.9165-1.653-2.1258v-.5678c0-1.2548.7896-2.1016 1.653-2.1016.8634 0 1.3601.4778 1.4875 1.0724M9 6c-.1352-.4735-.7506-.9219-1.46-.8972-.7092.0246-1.344.57-1.344 1.2166s.4198.8812 1.3445.9805C8.465 7.3992 8.968 7.9337 9 8.5c.032.5663-.454 1.398-1.4595 1.398C6.6593 9.898 6 9 5.963 8.4851m-1.4748.5368c-.2635.5941-.8099.876-1.5443.876s-1.7073-.6248-1.7073-2.204v-.4603c0-1.0416.721-2.131 1.7073-2.131.9864 0 1.6425 1.031 1.5443 2.2492h-2.956"></path></g></svg></kbd><span class="DocSearch-Label">to close</span></li>
+        </ul>
+        <p class="d-md-none">Search by <a class="text-decoration-none" href="https://github.com/nextapps-de/flexsearch">FlexSearch</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <div class="wrap container-lg" role="document">
+      <div class="content">
+      
+        
+<section class="section container-fluid mt-n3 pb-3">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h1 class="display-3 fw-bold mt-5">mcpx</h1>
+    </div>
+    <div class="col-lg-9 col-xl-8 text-center">
+      <p class="lead fs-4 text-muted my-4">One command installs an MCP server into every client you have<br>A local, no-account, cross-client MCP installer — detect clients, back up configs, merge idempotently, verify with a handshake</p>
+      <div class="home-badges d-flex flex-wrap justify-content-center align-items-center gap-2 mb-4">
+        <a href="https://github.com/SuperMarioYL/mcpx/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-black" alt="license"></a><a href="https://github.com/SuperMarioYL/mcpx/releases"><img src="https://img.shields.io/github/v/release/SuperMarioYL/mcpx" alt="latest release"></a><a href="https://github.com/SuperMarioYL/mcpx/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/SuperMarioYL/mcpx/ci.yml?branch=main&amp;label=ci" alt="ci"></a><img src="https://img.shields.io/badge/go-1.24-00ADD8?logo=go&amp;logoColor=white" alt="go 1.24"><img src="https://img.shields.io/badge/MCP-ready-5E5CE6" alt="MCP ready">
+      </div>
+      <div class="my-5">
+        <div class="d-flex flex-wrap justify-content-center gap-3 mb-3">
+          <a class="btn btn-primary btn-lg px-4" href="#demo" role="button">Demo</a><a class="btn btn-primary btn-lg px-4" href="#problem" role="button">What It Solves</a><a class="btn btn-primary btn-lg px-4" href="#quickstart" role="button">Quickstart</a><a class="btn btn-primary btn-lg px-4" href="#how" role="button">How It Works</a><a class="btn btn-primary btn-lg px-4" href="#clients" role="button">Client Adapters</a><a class="btn btn-primary btn-lg px-4" href="#faq" role="button">FAQ</a>
+        </div>
+        <div class="d-flex justify-content-center">
+          <a class="btn btn-outline-secondary px-4" href="https://github.com/SuperMarioYL/mcpx" role="button">GitHub</a>
+        </div>
+      </div>
+      <div class="home-hero mx-auto mb-5">
+        <img class="hero-img hero-img-light img-fluid" src="/assets/hero-light.svg" alt="">
+        <img class="hero-img hero-img-dark img-fluid" src="/assets/hero-dark.svg" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="op-sections">
+  <section id="demo" class="op-section op-type-demo">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h2 class="op-section-title">Demo</h2>
+    </div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-10 op-media text-center"><p><img src="/assets/demo.gif" width="1100" height="680" alt="mcpx demo - one mcpx add installs into every client and handshake-verifies each" loading="lazy" decoding="async"></p>
+<p><em>One <code>mcpx add</code>: detect the clients on this machine → back up → write each client&rsquo;s own schema → handshake-verify each one — ending in <code>3/3 clients ready</code>.</em></p>
+</div>
+  </div>
+</section>
+
+<section id="problem" class="op-section op-type-cards">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h2 class="op-section-title">What It Solves</h2>
+    </div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-9 col-xl-8 op-body op-intro text-center"><p>The supply side of MCP servers has exploded — the <code>awesome-mcp-servers</code> directory alone has 90k+ stars. Finding a good server keeps getting easier; installing it into your clients is still stuck in the manual era.</p>
+</div>
+  </div>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center op-cards">
+    <div class="col d-flex">
+      <div class="card op-card h-100 w-100">
+        <div class="card-body">
+          <div class="op-card-icon-wrap">
+            <svg
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+ 
+  stroke-linecap="round"
+  stroke-linejoin="round"
+ 
+ class="outline/files svg-inline op-card-icon" height="2.25rem" id="svg-files" role="img" stroke-width="1.5" width="2.25rem">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M15 3v4a1 1 0 0 0 1 1h4" />
+  <path d="M18 17h-7a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h4l5 5v7a2 2 0 0 1 -2 2" />
+  <path d="M16 17v2a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h2" />
+</svg>
+          </div>
+          <h3 class="h5 op-card-title">N clients × 5-6 manual steps</h3>
+          <div class="op-card-text"><p>Look up where this client keeps its config, look up the schema it expects, hand-edit the JSON or TOML, restart the client, fail, edit again — and that whole loop <strong>multiplies by the number of clients you use</strong>. The same <code>filesystem</code> server is written three different ways: Claude Code (<code>~/.claude.json</code>, with <code>&quot;type&quot;: &quot;stdio&quot;</code>), Codex (a TOML table in <code>~/.codex/config.toml</code>), Cursor (<code>~/.cursor/mcp.json</code>, without <code>type</code>). And a client&rsquo;s own installer (e.g. <code>claude mcp add</code>) only writes itself — no vendor maintains config writers for its competitors.</p>
+</div>
+        </div>
+      </div>
+    </div>
+    <div class="col d-flex">
+      <div class="card op-card h-100 w-100">
+        <div class="card-body">
+          <div class="op-card-icon-wrap">
+            <svg
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+ 
+  stroke-linecap="round"
+  stroke-linejoin="round"
+ 
+ class="outline/terminal-2 svg-inline op-card-icon" height="2.25rem" id="svg-terminal-2" role="img" stroke-width="1.5" width="2.25rem">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M8 9l3 3l-3 3" />
+  <path d="M13 15l3 0" />
+  <path d="M3 6a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2l0 -12" />
+</svg>
+          </div>
+          <h3 class="h5 op-card-title">Collapsed into one local command</h3>
+          <div class="op-card-text"><p><code>mcpx add &lt;server&gt;</code>, once: it detects every client on your machine, writes each client&rsquo;s own schema, handshake-verifies each one, and finishes with <code>3/3 clients ready</code>. A single binary, entirely local — no account, no cloud; the core is open source, MIT-licensed, and will never sit behind a paywall.</p>
+</div>
+        </div>
+      </div>
+    </div>
+    <div class="col d-flex">
+      <div class="card op-card h-100 w-100">
+        <div class="card-body">
+          <div class="op-card-icon-wrap">
+            <svg
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+ 
+  stroke-linecap="round"
+  stroke-linejoin="round"
+ 
+ class="outline/shield-check svg-inline op-card-icon" height="2.25rem" id="svg-shield-check" role="img" stroke-width="1.5" width="2.25rem">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+  <path d="M15 19l2 2l4 -4" />
+</svg>
+          </div>
+          <h3 class="h5 op-card-title">The safety contract: backup-first · idempotent · verified</h3>
+          <div class="op-card-text"><p>Before writing, the original config is copied to a timestamped backup; the unit of merge is a single server entry, so everything you maintain by hand stays exactly as it was and re-running is a stable no-op; after writing, the server is launched on the spot for an <code>initialize</code> + <code>tools/list</code> handshake, so a broken install surfaces immediately. Undo is one <code>mcpx remove</code> away.</p>
+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quickstart" class="op-section op-type-code">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h2 class="op-section-title">Quickstart</h2>
+    </div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-9 col-xl-8 op-body op-code"><p>From zero to &ldquo;every client has the same MCP server, handshake-verified&rdquo; in about two minutes. Pick any of the three install paths — each ends with a single statically compiled <code>mcpx</code> binary on your PATH.</p>
+<h3 id="install-option-1---go-install-requires-go-124">Install option 1 - go install (requires Go 1.24+)</h3>
+
+
+
+<div class="expressive-code">
+  <figure class="frame is-terminal not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">go install github.com/SuperMarioYL/mcpx/cmd/mcpx@latest</span></span></code></pre></div>
+  </figure>
+</div>
+<h3 id="install-option-2---download-a-prebuilt-binary">Install option 2 - download a prebuilt binary</h3>
+<p>Every 
+
+<a class="link link--text" href="https://github.com/SuperMarioYL/mcpx/releases" rel="external">GitHub Release</a> ships archives for Linux / macOS / Windows × amd64 / arm64, with a SHA-256 <code>checksums.txt</code> alongside.</p>
+
+
+
+<div class="expressive-code">
+  <figure class="frame is-terminal not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="c1"># Example: macOS Apple Silicon, v0.1.0 — pick your platform on the Releases page</span>
+</span></span><span class="line"><span class="cl">curl -LO https://github.com/SuperMarioYL/mcpx/releases/download/v0.1.0/mcpx_0.1.0_darwin_arm64.tar.gz
+</span></span><span class="line"><span class="cl">tar -xzf mcpx_0.1.0_darwin_arm64.tar.gz
+</span></span><span class="line"><span class="cl">sudo mv mcpx /usr/local/bin/
+</span></span><span class="line"><span class="cl">mcpx --version</span></span></code></pre></div>
+  </figure>
+</div>
+<h3 id="install-option-3---build-from-source">Install option 3 - build from source</h3>
+
+
+
+<div class="expressive-code">
+  <figure class="frame is-terminal not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git clone https://github.com/SuperMarioYL/mcpx.git
+</span></span><span class="line"><span class="cl"><span class="nb">cd</span> mcpx
+</span></span><span class="line"><span class="cl">go build ./cmd/mcpx
+</span></span><span class="line"><span class="cl">./mcpx --version</span></span></code></pre></div>
+  </figure>
+</div>
+<h3 id="run-it---mcpx-add-filesystem">Run it - mcpx add filesystem</h3>
+<p><code>filesystem</code> is the local-filesystem server from the built-in catalog (<code>mcpx catalog</code> lists all 8). On a machine with Claude Code, Claude Desktop, and Codex installed:</p>
+
+
+
+<div class="expressive-code">
+  <figure class="frame is-terminal not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">mcpx add filesystem</span></span></code></pre></div>
+  </figure>
+</div>
+
+
+
+<div class="expressive-code">
+  <figure class="frame not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">Detected 3 client(s): Claude Code, Claude Desktop, Codex
+</span></span><span class="line"><span class="cl">  · Cursor not detected (no config at /Users/you/.cursor/mcp.json)
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">Installing filesystem (npx -y @modelcontextprotocol/server-filesystem .) into 3 client(s)
+</span></span><span class="line"><span class="cl">Write &#34;filesystem&#34; into 3 client(s)? [y/N] y
+</span></span><span class="line"><span class="cl">  Claude Code      backup → write → merged
+</span></span><span class="line"><span class="cl">                   backup: /Users/you/.claude.json.mcpx.bak.20260704-112634
+</span></span><span class="line"><span class="cl">                   ✓ handshake OK (initialize + tools/list, 12 tools)
+</span></span><span class="line"><span class="cl">  Claude Desktop   backup → write → merged
+</span></span><span class="line"><span class="cl">                   ✓ handshake OK (initialize + tools/list, 12 tools)
+</span></span><span class="line"><span class="cl">  Codex            backup → write → merged
+</span></span><span class="line"><span class="cl">                   ✓ handshake OK (initialize + tools/list, 12 tools)
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">✓ 3/3 clients ready
+</span></span><span class="line"><span class="cl">Restart (or reload) the affected clients to pick up the new server.</span></span></code></pre></div>
+  </figure>
+</div>
+<h3 id="reading-the-output">Reading the output</h3>
+<ul>
+<li><strong>Detection</strong> — a client counts as detected only when its config file actually exists on disk; there is no <code>~/.cursor/mcp.json</code> here, so Cursor is explicitly skipped — mcpx never invents a config file to guess-write into.</li>
+<li><strong>Backup → write</strong> — each client gets a timestamped backup first (<code>&lt;config&gt;.mcpx.bak.&lt;timestamp&gt;</code>), then only this one entry is merged into that client&rsquo;s own schema; every other key is left untouched.</li>
+<li><strong>Handshake</strong> — the server is spawned as a stdio subprocess; OK requires both <code>initialize</code> and <code>tools/list</code> to round-trip, and the tool count is reported.</li>
+<li><strong>Idempotency</strong> — re-running shows <code>already up to date (idempotent no-op)</code>: no file change, no new backup, but the handshake re-runs as a re-verify.</li>
+<li><strong>Preview and undo</strong> — add <code>--dry-run</code> to any command to look without touching; <code>mcpx remove filesystem</code> undoes the install (with a fresh backup taken first).</li>
+</ul>
+</div>
+  </div>
+</section>
+
+<section id="how" class="op-section op-type-figure">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h2 class="op-section-title">How It Works</h2>
+    </div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-10 op-media text-center"><p><img src="/assets/atlas-light.svg" alt="mcpx four-stage pipeline (light)" loading="lazy" decoding="async">
+<img src="/assets/atlas-dark.svg" alt="mcpx four-stage pipeline (dark)" loading="lazy" decoding="async"></p>
+<p><em>A single <code>mcpx add</code> runs a four-stage pipeline inside one process: <strong>detect</strong> (only config files that actually exist on disk count — never guess-write) → <strong>backup</strong> (a timestamped sibling file, taken only when content is actually about to change) → <strong>idempotent merge</strong> (touch a single server entry, write atomically) → <strong>handshake</strong> (stdio subprocess + raw JSON-RPC, capped at 8 seconds). One binary, no daemon, no MCP SDK dependency.</em></p>
+</div>
+  </div>
+</section>
+
+<section id="clients" class="op-section op-type-prose">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h2 class="op-section-title">Client Adapters</h2>
+    </div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-9 col-xl-8 op-body"><p>Inside mcpx, a server is a client-agnostic spec (name + command + args + environment). Built-in client adapters translate that spec into each client&rsquo;s own schema. Four adapters today:</p>
+<table>
+  <thead>
+      <tr>
+          <th>Client</th>
+          <th>Config file</th>
+          <th>Format</th>
+          <th>Entry shape</th>
+          <th>Detection semantics</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Claude Code</td>
+          <td><code>~/.claude.json</code></td>
+          <td>JSON</td>
+          <td><code>mcpServers.&lt;name&gt;</code> with <code>&quot;type&quot;: &quot;stdio&quot;</code></td>
+          <td>written iff the file exists</td>
+      </tr>
+      <tr>
+          <td>Claude Desktop</td>
+          <td>macOS: <code>~/Library/Application Support/Claude/claude_desktop_config.json</code><br>Windows: <code>%APPDATA%\Claude\claude_desktop_config.json</code><br>Linux: <code>~/.config/Claude/claude_desktop_config.json</code></td>
+          <td>JSON</td>
+          <td><code>mcpServers.&lt;name&gt;</code> (no <code>type</code> field)</td>
+          <td>written iff the file exists; other OSes report <code>skipped</code></td>
+      </tr>
+      <tr>
+          <td>Codex</td>
+          <td><code>~/.codex/config.toml</code></td>
+          <td>TOML</td>
+          <td><code>[mcp_servers.&lt;name&gt;]</code> with <code>command</code> / <code>args</code> / <code>env</code></td>
+          <td>written iff the file exists</td>
+      </tr>
+      <tr>
+          <td>Cursor</td>
+          <td><code>~/.cursor/mcp.json</code></td>
+          <td>JSON</td>
+          <td><code>mcpServers.&lt;name&gt;</code> (no <code>type</code> field)</td>
+          <td>fail-soft: skipped when no config file</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="what-each-stage-means">What each stage means</h3>
+<ul>
+<li><strong>Detection is conservative</strong> — mcpx resolves each client&rsquo;s config path on this machine; a client counts as detected only when its config file actually exists. A missing file is reported as <code>not detected</code>; a path unresolvable on the current OS is reported as <code>skipped</code> with the reason, and never becomes a write target. <code>--clients</code> restricts the scope (e.g. <code>--clients claude-code,codex</code>).</li>
+<li><strong>Backups happen only when something will change</strong> — the original config is copied in full to a timestamped sibling, <code>&lt;config&gt;.mcpx.bak.&lt;YYYYMMDD-HHMMSS&gt;</code>; <code>remove</code> backs up before deleting too; idempotent no-ops and <code>--dry-run</code> create none.</li>
+<li><strong>The merge touches one entry</strong> — JSON clients get a key-path write that sets only <code>mcpServers.&lt;name&gt;</code>, with a semantic comparison first (key order and whitespace don&rsquo;t count as change), so repeats are stable no-ops; the TOML client (Codex) has its whole <code>config.toml</code> parsed, only the <code>[mcp_servers.&lt;name&gt;]</code> table replaced, and the file re-serialized — all other tables keep their data (comments and hand-formatting are not preserved). Every write is atomic: temp file in the same directory, then rename — a crash mid-write can never leave a truncated config.</li>
+<li><strong>Verification is a first-class step</strong> — after writing, mcpx launches the server as a stdio subprocess and drives raw JSON-RPC through <code>initialize</code>, <code>notifications/initialized</code>, and <code>tools/list</code>, capped at 8 seconds. <code>✓ OK</code> means both requests round-tripped; <code>! WARN</code> means a timeout — the entry is kept, never rolled back (a first run may spend more than 8 seconds just having <code>npx</code>/<code>uvx</code> fetch its package; a timeout is not proof of a broken config); <code>✗ FAIL</code> reports the reason per client. The handshake is built directly on <code>os/exec</code> plus standard-library JSON — no MCP SDK dependency.</li>
+</ul>
+<h3 id="the-same-entry-per-client">The same entry, per client</h3>
+<p>The same <code>mcpx add filesystem</code>, in Claude Code (JSON):</p>
+
+
+
+<div class="expressive-code">
+  <figure class="frame not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nt">&#34;mcpServers&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;filesystem&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;type&#34;</span><span class="p">:</span> <span class="s2">&#34;stdio&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;command&#34;</span><span class="p">:</span> <span class="s2">&#34;npx&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;args&#34;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&#34;-y&#34;</span><span class="p">,</span> <span class="s2">&#34;@modelcontextprotocol/server-filesystem&#34;</span><span class="p">,</span> <span class="s2">&#34;.&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;env&#34;</span><span class="p">:</span> <span class="p">{}</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">  <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span></span></span></code></pre></div>
+  </figure>
+</div>
+<p>and in Codex (TOML):</p>
+
+
+
+<div class="expressive-code">
+  <figure class="frame not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">mcp_servers</span><span class="p">.</span><span class="nx">filesystem</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="nx">command</span> <span class="p">=</span> <span class="s2">&#34;npx&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="nx">args</span> <span class="p">=</span> <span class="p">[</span><span class="s2">&#34;-y&#34;</span><span class="p">,</span> <span class="s2">&#34;@modelcontextprotocol/server-filesystem&#34;</span><span class="p">,</span> <span class="s2">&#34;.&#34;</span><span class="p">]</span></span></span></code></pre></div>
+  </figure>
+</div>
+<p>(The <code>env</code> table is written only when environment variables were supplied via <code>--env</code>; Claude Desktop and Cursor use the same JSON shape as Claude Code minus the <code>type</code> field.)</p>
+</div>
+  </div>
+</section>
+
+<section id="faq" class="op-section op-type-faq">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h2 class="op-section-title">FAQ</h2>
+    </div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-9 col-xl-8">
+      <div class="accordion op-faq" id="op-faq-faq">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-0" aria-expanded="false" aria-controls="op-faq-faq-0">
+              Will mcpx break my existing config?
+            </button>
+          </h3>
+          <div id="op-faq-faq-0" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>No — that is the tool&rsquo;s first design constraint. Three layers of protection: <strong>before writing</strong>, the original file is copied in full to a timestamped backup; <strong>while writing</strong>, only the <code>mcpServers.&lt;name&gt;</code> entry (or the <code>[mcp_servers.&lt;name&gt;]</code> TOML table) is merged — every other key and every other server entry is preserved; <strong>on disk</strong>, writes are atomic (temp file in the same directory, then rename), so even a crash mid-write cannot leave a truncated config file. The one known exception: Codex&rsquo;s <code>config.toml</code> goes through parse-and-re-serialize — all tables and values survive, but TOML comments and hand-formatting are not preserved.</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-1" aria-expanded="false" aria-controls="op-faq-faq-1">
+              Where do backups live, and what do they look like?
+            </button>
+          </h3>
+          <div id="op-faq-faq-1" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>A backup is a sibling of the config file, named <code>&lt;config&gt;.mcpx.bak.&lt;YYYYMMDD-HHMMSS&gt;</code> — e.g. <code>~/.claude.json.mcpx.bak.20260704-112634</code>. Both <code>add</code> and <code>remove</code> take one before each real modification. mcpx never cleans backups up automatically — to restore, copy the backup back over the original.</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-2" aria-expanded="false" aria-controls="op-faq-faq-2">
+              What exactly does &ldquo;idempotent&rdquo; mean here?
+            </button>
+          </h3>
+          <div id="op-faq-faq-2" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>Run the same <code>mcpx add</code> twice and the second run is a stable no-op: mcpx compares the config semantically before and after (key order and whitespace don&rsquo;t count as change), and when the content is identical it writes nothing, creates no new backup, and prints <code>already up to date (idempotent no-op)</code>. The handshake still re-runs, though — so a repeated <code>add</code> doubles as a &ldquo;re-verify the connection&rdquo; command.</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-3" aria-expanded="false" aria-controls="op-faq-faq-3">
+              What happens when the handshake fails? Does it roll back my config?
+            </button>
+          </h3>
+          <div id="op-faq-faq-3" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>No automatic rollback — that&rsquo;s a deliberate fail-soft design. The three verdicts: <code>✓ OK</code> — <code>initialize</code> and <code>tools/list</code> both round-tripped within 8 seconds; <code>! WARN</code> — the handshake timed out, and the entry is kept, never rolled back (a server&rsquo;s first run may spend more than 8 seconds just having <code>npx</code>/<code>uvx</code> fetch its package, and a timeout is not proof of a broken config); <code>✗ FAIL</code> — the process couldn&rsquo;t start or a protocol error occurred, with the reason reported per client. In every case the write itself already happened and is backed up. To undo, run <code>mcpx remove &lt;server&gt;</code> or restore the backup.</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-4" aria-expanded="false" aria-controls="op-faq-faq-4">
+              Which clients are supported? What if mine isn&rsquo;t detected?
+            </button>
+          </h3>
+          <div id="op-faq-faq-4" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>Four adapters today: Claude Code (<code>~/.claude.json</code>), Claude Desktop (the platform-specific <code>claude_desktop_config.json</code> path on macOS / Windows / Linux), Codex (<code>~/.codex/config.toml</code>), and Cursor (<code>~/.cursor/mcp.json</code>). Detection is conservative: <strong>a client counts as detected only when its config file exists on disk.</strong> When the file is missing, mcpx prints <code>not detected (no config at ...)</code> and skips it — it will never fabricate a config for a client that may not even be installed. Use <code>--clients</code> to restrict the operation explicitly.</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-5" aria-expanded="false" aria-controls="op-faq-faq-5">
+              Does mcpx install the server&rsquo;s packages?
+            </button>
+          </h3>
+          <div id="op-faq-faq-5" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>No. mcpx writes <strong>launch configuration</strong> (command + args + environment) — it downloads and installs no server binaries or packages. The built-in catalog launches servers through <code>npx</code> / <code>uvx</code>, and those runners fetch the actual package on the server&rsquo;s first run.</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-6" aria-expanded="false" aria-controls="op-faq-faq-6">
+              Does mcpx need an account? Does it talk to the network?
+            </button>
+          </h3>
+          <div id="op-faq-faq-6" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>No account, and mcpx itself makes no network requests — detection, backup, and writing are pure local file operations, and the handshake talks to the server over stdio on your machine. (The server under test may use the network itself — e.g. <code>npx</code> downloading its package on first run — but that&rsquo;s the server runner&rsquo;s behavior, not mcpx&rsquo;s.)</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-7" aria-expanded="false" aria-controls="op-faq-faq-7">
+              Are secrets passed via &ndash;env safe?
+            </button>
+          </h3>
+          <div id="op-faq-faq-7" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>Values given as <code>--env K=V</code> are written <strong>in plain text</strong> into each client&rsquo;s config file — exactly as they would be if you configured the MCP server by hand; that&rsquo;s how the clients&rsquo; own config formats work — and injected into the server process during the handshake. Treat them like you treat the client config itself: don&rsquo;t commit config files containing secrets to version control.</p>
+</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</div>
+
+
+      
+      </div>
+    </div>
+    
+<div class="d-flex justify-content-start">
+  <div class="bg-dots"></div>
+</div>
+
+    
+    <footer class="footer text-muted">
+  <div class="container-lg">
+    <div class="row">
+      <div class="col-lg-8 text-lg-start">
+        <ul class="list-inline">
+          
+        </ul>
+      </div>
+      <div class="col-lg-8 text-lg-end">
+        <ul class="list-inline">
+          <li class="list-inline-item"><a class="text-muted" href="https://github.com/SuperMarioYL/mcpx">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <script async
+  src="/js/bootstrap.e4fcad8bd36ade79b65b328fc7b4e4cb8b08dc4771748ede1ef7f51143e7e80e.js"
+  integrity="sha256-5Pyti9Nq3nm2WzKPx7Tky4sI3EdxdI7eHvf1EUPn6A4=">
+</script>
+
+
+<script async
+  src="/js/app.bcecfde5703b56c7ea40c3f74450ecae5ca4bfa0970e608bc5edf66eeb79ad27.js"
+  integrity="sha256-vOz95XA7VsfqQMP3RFDsrlykv6CXDmCLxe32but5rSc=">
+</script>
+
+<script async
+  src="/js/flexsearch.en.e09f0216f29b596c5648dcb5e88ff6b7a976a3352c87e5fe2ddd8023eabcedc4.js"
+  integrity="sha256-4J8CFvKbWWxWSNy16I/2t6l2ozUsh&#43;X&#43;Ld2AI&#43;q87cQ=">
+</script>
+<script async
+  src="/js/search-modal.96e662d8f691fe25c859a3437074b485f2d7bed0bca612725028c6cf4322e2f2.js"
+  integrity="sha256-luZi2PaR/iXIWaNDcHS0hfLXvtC8phJyUCjGz0Mi4vI=">
+</script>
+
+
+    
+  </body>
+</html>

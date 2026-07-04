@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh" data-bs-theme="auto">
+  <head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" href="https://mcpx.lei6393.com/fonts/vendor/jost/jost-v4-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://mcpx.lei6393.com/fonts/vendor/jost/jost-v4-latin-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://mcpx.lei6393.com/fonts/vendor/jost/jost-v4-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<script 
+  src="/js/color-mode.7d9843fe8d06b487f08000f3dfc783b2c283d303e738a3e80bd25a903243b9aa.js"
+  integrity="sha256-fZhD/o0GtIfwgADz38eDssKD0wPnOKPoC9JakDJDuao=">
+</script>
+
+
+<link rel="stylesheet" href="/main.85c10effeeb8b87426458eba9c06fcd8b9c9265a7e870679c1b9da285eaf443dca4f07a80affe24bcc2fa9371384d0635039ffc67495d7c7e66821274be4a3c8.css" integrity="sha512-hcEO/+64uHQmRY66nAb82LnJJlp+hwZ5wbnaKF6vRD3KTweoCv/iS8wvqTcThNBjUDn/xnSV18fmaCEnS+SjyA==" crossorigin="anonymous">
+
+<noscript><style>img.lazyload { display: none; }</style></noscript><base href="https://mcpx.lei6393.com/">
+
+  <link rel="canonical" href="https://mcpx.lei6393.com/">
+    <link rel="alternate" hreflang="x-default" href="https://mcpx.lei6393.com/">
+    <link rel="alternate" hreflang="zh" href="https://mcpx.lei6393.com/">
+    <link rel="alternate" hreflang="en" href="https://mcpx.lei6393.com/en/">
+
+  <link rel="alternate" type="application/rss+xml" href="https://mcpx.lei6393.com/index.xml" title="mcpx">
+
+<title>mcpx  |  mcpx</title>
+<meta name="description" content="本地、无账号的 MCP 跨客户端安装器——探测客户端、备份配置、幂等写入、握手验证">
+
+
+    
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    
+      <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    
+      <link
+        rel="apple-touch-icon"
+        href="/apple-touch-icon.png"
+        sizes="180x180"
+        type="image/png"
+      >
+      <link
+        rel="icon"
+        href="/favicon-192x192.png"
+        sizes="192x192"
+        type="image/png"
+      >
+      <link
+        rel="icon"
+        href="/favicon-512x512.png"
+        sizes="512x512"
+        type="image/png"
+      >
+<link rel="manifest" href="/manifest.webmanifest">
+
+<meta property="og:url" content="https://mcpx.lei6393.com/">
+  <meta property="og:site_name" content="mcpx">
+  <meta property="og:title" content="mcpx">
+  <meta property="og:description" content="本地、无账号的 MCP 跨客户端安装器——探测客户端、备份配置、幂等写入、握手验证">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="mcpx">
+  <meta name="twitter:description" content="本地、无账号的 MCP 跨客户端安装器——探测客户端、备份配置、幂等写入、握手验证">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "url": "https://mcpx.lei6393.com/",
+      "name": "mcpx",
+      "description": "本地、无账号的 MCP 跨客户端安装器——探测客户端、备份配置、幂等写入、握手验证"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "url": "https://mcpx.lei6393.com/",
+      "name": "mcpx",
+      "sameAs": [
+        "https://github.com/SuperMarioYL/mcpx"
+      ],
+      "logo": {
+        "@id": "https://mcpx.lei6393.com/favicon-512x512.png"
+      }
+    }
+  ]
+}
+</script>
+
+
+
+
+<meta name="google-site-verification" content="AKwgEpVubW0iVPeZN2RkopUMJbx4K-Yy8aWwCZq-T34" />
+<meta name="baidu-site-verification" content="codeva-E3148CbKk3" />
+
+</head>
+
+  
+  <body class="single home" data-bs-spy="scroll" data-bs-target="#toc" data-bs-root-margin="0px 0px -60%" data-bs-smooth-scroll="true" tabindex="0">
+    <div class="sticky-top">
+<header class="navbar navbar-expand-lg">
+  <div class="container-lg">
+  
+    <a class="navbar-brand me-auto me-lg-3" href="/">mcpx</a>
+
+    
+    
+    <button type="button" id="searchToggleMobile" class="btn btn-link nav-link mx-2 d-lg-none" aria-label="Search website">
+      <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+        <circle cx="10" cy="10" r="7"></circle>
+        <line x1="21" y1="21" x2="15" y2="15"></line>
+      </svg>
+    </button>
+    
+    
+    <button class="btn btn-link nav-link mx-2 order-3 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavMain" aria-controls="offcanvasNavMain" aria-label="Open main navigation menu">
+      <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-menu" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+        <line x1="4" y1="8" x2="20" y2="8"></line>
+        <line x1="4" y1="16" x2="20" y2="16"></line>
+      </svg>
+    </button>
+
+    
+    <div class="offcanvas offcanvas-end h-auto" tabindex="-1" id="offcanvasNavMain" aria-labelledby="offcanvasNavMainLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavMainLabel">mcpx</h5>
+        <button type="button" class="btn btn-link nav-link p-0 ms-auto" data-bs-dismiss="offcanvas" aria-label="Close">
+          <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-x" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <path d="M18 6l-12 12"></path>
+            <path d="M6 6l12 12"></path>
+         </svg>
+        </button>
+      </div>
+      
+      <div class="offcanvas-body d-flex flex-column flex-lg-row justify-content-between">
+        <ul class="navbar-nav flex-grow-1"><li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/#demo">效果演示</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/#problem">它解决什么</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/#quickstart">快速开始</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/#how">工作原理</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/#clients">客户端适配</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/#faq">常见问题</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://mcpx.lei6393.com/docs/commands/">命令参考</a>
+              </li>
+            </ul>
+
+        
+        
+        <button type="button" id="searchToggleDesktop" class="btn btn-link nav-link p-2 d-none d-lg-block" aria-label="Search website">
+          <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <circle cx="10" cy="10" r="7"></circle>
+            <line x1="21" y1="21" x2="15" y2="15"></line>
+          </svg>
+        </button>
+        
+        <div class="dropdown mt-1 order-lg-2">
+          <button class="btn btn-dropdown dropdown-toggle" id="doks-languages" data-bs-toggle="dropdown" aria-expanded="false" data-bs-display="static">
+            <span class="dropdown-caret">
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-language" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                <path d="M4 5h7"></path>
+                <path d="M9 3v2c0 4.418 -2.239 8 -5 8"></path>
+                <path d="M5 9c0 2.144 2.952 3.908 6.7 4"></path>
+                <path d="M12 20l4 -9l4 9"></path>
+                <path d="M19.1 18h-6.2"></path>
+              </svg>
+              <span id="doks-language-current">中文</span>
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-chevron-down" width="24" height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                <path d="M6 9l6 6l6 -6"></path>
+              </svg>
+            </span>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-lg-end me-lg-2 shadow rounded border-0" aria-labelledby="doks-languages">
+
+            <li><span class="dropdown-item current" aria-current="true">中文</span></li>
+
+            <li><hr class="dropdown-divider"></li>
+
+            
+              <li><a class="dropdown-item " rel="alternate" href="/en/" hreflang="en" lang="en">English</a></li>
+            
+              
+          </ul>
+        </div>
+        
+        
+        <button id="buttonColorMode" class="btn btn-link nav-link mt-3 mt-lg-0 p-0 ms-lg-2 me-lg-1" type="button" aria-label="Toggle theme">
+          <svg data-bs-theme-value="dark" xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-moon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"></path>
+          </svg>
+          <svg data-bs-theme-value="light" xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-sun" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0m-5 0h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"></path>
+          </svg>
+        </button>
+        
+        <ul id="socialMenu" class="nav flex-row order-lg-4">
+          <li class="nav-item">
+              <a class="nav-link social-link" href="https://github.com/SuperMarioYL/mcpx"><svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-github" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5"></path></svg><small class="ms-2 visually-hidden">GitHub</small></a>
+            </li>
+          </ul>
+        
+        </div>
+    </div>
+
+    
+    </div>
+</header>
+</div>
+
+<div class="modal" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-fullscreen-md-down">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title fs-5 visually-hidden" id="searchModalLabel"></h2>
+        <button type="button" class="btn-close visually-hidden" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="search-input flex-grow-1 d-none">
+          <form id="search-form" class="search-form" action="#" method="post" accept-charset="UTF-8" role="search">
+            <label for="query" class="visually-hidden"></label>
+            <div class="d-flex">
+              <input type="search" id="query" name="query" class="search-text form-control form-control-lg" placeholder="" aria-label="" maxlength="128" autocomplete="off">
+              <button type="button" class="btn btn-link text-decoration-none px-0 ms-3 d-md-none" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p class="search-loading status message d-none mt-3 text-center"></p>
+        <p class="search-no-recent message d-none mt-3 text-center"></p>
+        <p class="search-no-results message d-none mt-3 text-center"> for "<strong><span class="query-no-results">Query here</span></strong>"</p>
+        <div id="searchResults" class="search-results"></div>
+        <template>
+          <article class="search-result list-view">
+            <div class="card my-3">
+              <div class="card-body">
+                <header>
+                  <h2 class="h5 title title-submitted mb-0"><a class="stretched-link text-decoration-none text-reset" href="#">Title here</a></h2>
+                  <div class="submitted d-none"><time class="created-date" datetime="1970-01-01T08:00:00&#43;08:00">1970-01-01T08:00:00&#43;08:00</time></div>
+                </header>
+                <div class="content">Summary here</div>
+              </div>
+            </div>
+          </article>
+        </template>
+      </div>
+      <div class="modal-footer">
+        <ul class="list-inline me-auto d-none d-md-block">
+          <li class="list-inline-item"><kbd class="me-2"><svg width="15" height="15" aria-label="Enter key" role="img"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"><path d="M12 3.53088v3c0 1-1 2-2 2H4M7 11.53088l-3-3 3-3"></path></g></svg></kbd><span class="DocSearch-Label">to select</span></li>
+          <li class="list-inline-item"><kbd class="me-2"><svg width="15" height="15" aria-label="Arrow down" role="img"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"><path d="M7.5 3.5v8M10.5 8.5l-3 3-3-3"></path></g></svg></kbd><kbd class="me-2"><svg width="15" height="15" aria-label="Arrow up" role="img"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"><path d="M7.5 11.5v-8M10.5 6.5l-3-3-3 3"></path></g></svg></kbd><span class="DocSearch-Label">to navigate</span></li>
+          <li class="list-inline-item"><kbd class="me-2"><svg width="15" height="15" aria-label="Escape key" role="img"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"><path d="M13.6167 8.936c-.1065.3583-.6883.962-1.4875.962-.7993 0-1.653-.9165-1.653-2.1258v-.5678c0-1.2548.7896-2.1016 1.653-2.1016.8634 0 1.3601.4778 1.4875 1.0724M9 6c-.1352-.4735-.7506-.9219-1.46-.8972-.7092.0246-1.344.57-1.344 1.2166s.4198.8812 1.3445.9805C8.465 7.3992 8.968 7.9337 9 8.5c.032.5663-.454 1.398-1.4595 1.398C6.6593 9.898 6 9 5.963 8.4851m-1.4748.5368c-.2635.5941-.8099.876-1.5443.876s-1.7073-.6248-1.7073-2.204v-.4603c0-1.0416.721-2.131 1.7073-2.131.9864 0 1.6425 1.031 1.5443 2.2492h-2.956"></path></g></svg></kbd><span class="DocSearch-Label">to close</span></li>
+        </ul>
+        <p class="d-md-none">Search by <a class="text-decoration-none" href="https://github.com/nextapps-de/flexsearch">FlexSearch</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <div class="wrap container-lg" role="document">
+      <div class="content">
+      
+        
+<section class="section container-fluid mt-n3 pb-3">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h1 class="display-3 fw-bold mt-5">mcpx</h1>
+    </div>
+    <div class="col-lg-9 col-xl-8 text-center">
+      <p class="lead fs-4 text-muted my-4">一条命令，把 MCP server 装进你所有的客户端<br>本地、无账号的 MCP 跨客户端安装器——探测客户端、备份配置、幂等写入、握手验证</p>
+      <div class="home-badges d-flex flex-wrap justify-content-center align-items-center gap-2 mb-4">
+        <a href="https://github.com/SuperMarioYL/mcpx/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-black" alt="license"></a><a href="https://github.com/SuperMarioYL/mcpx/releases"><img src="https://img.shields.io/github/v/release/SuperMarioYL/mcpx" alt="latest release"></a><a href="https://github.com/SuperMarioYL/mcpx/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/SuperMarioYL/mcpx/ci.yml?branch=main&amp;label=ci" alt="ci"></a><img src="https://img.shields.io/badge/go-1.24-00ADD8?logo=go&amp;logoColor=white" alt="go 1.24"><img src="https://img.shields.io/badge/MCP-ready-5E5CE6" alt="MCP ready">
+      </div>
+      <div class="my-5">
+        <div class="d-flex flex-wrap justify-content-center gap-3 mb-3">
+          <a class="btn btn-primary btn-lg px-4" href="#demo" role="button">效果演示</a><a class="btn btn-primary btn-lg px-4" href="#problem" role="button">它解决什么</a><a class="btn btn-primary btn-lg px-4" href="#quickstart" role="button">快速开始</a><a class="btn btn-primary btn-lg px-4" href="#how" role="button">工作原理</a><a class="btn btn-primary btn-lg px-4" href="#clients" role="button">客户端适配</a><a class="btn btn-primary btn-lg px-4" href="#faq" role="button">常见问题</a>
+        </div>
+        <div class="d-flex justify-content-center">
+          <a class="btn btn-outline-secondary px-4" href="https://github.com/SuperMarioYL/mcpx" role="button">GitHub</a>
+        </div>
+      </div>
+      <div class="home-hero mx-auto mb-5">
+        <img class="hero-img hero-img-light img-fluid" src="/assets/hero-light.svg" alt="">
+        <img class="hero-img hero-img-dark img-fluid" src="/assets/hero-dark.svg" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="op-sections">
+  <section id="demo" class="op-section op-type-demo">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h2 class="op-section-title">效果演示</h2>
+    </div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-10 op-media text-center"><p><img src="/assets/demo.gif" width="1100" height="680" alt="mcpx 演示 - 一条 mcpx add 装进所有客户端并逐一握手验证" loading="lazy" decoding="async"></p>
+<p><em>一条 <code>mcpx add</code>：探测本机客户端 → 备份 → 按各家 schema 写入 → 逐一握手验证，最后 <code>3/3 clients ready</code>。</em></p>
+</div>
+  </div>
+</section>
+
+<section id="problem" class="op-section op-type-cards">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h2 class="op-section-title">它解决什么</h2>
+    </div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-9 col-xl-8 op-body op-intro text-center"><p>MCP server 的供给侧已经爆炸——光 <code>awesome-mcp-servers</code> 一个目录就有 90k+ star。找到一个好用的 server 越来越容易，但装进客户端这一步还停留在手工时代。</p>
+</div>
+  </div>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center op-cards">
+    <div class="col d-flex">
+      <div class="card op-card h-100 w-100">
+        <div class="card-body">
+          <div class="op-card-icon-wrap">
+            <svg
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+ 
+  stroke-linecap="round"
+  stroke-linejoin="round"
+ 
+ class="outline/files svg-inline op-card-icon" height="2.25rem" id="svg-files" role="img" stroke-width="1.5" width="2.25rem">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M15 3v4a1 1 0 0 0 1 1h4" />
+  <path d="M18 17h-7a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h4l5 5v7a2 2 0 0 1 -2 2" />
+  <path d="M16 17v2a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h2" />
+</svg>
+          </div>
+          <h3 class="h5 op-card-title">N 个客户端 × 5-6 步手工活</h3>
+          <div class="op-card-text"><p>查这个客户端的配置文件在哪、查它要求的 schema、手改 JSON 或 TOML、重启客户端、失败了回去再改——整套流程还要<strong>乘以你用的客户端数量</strong>。同一个 <code>filesystem</code> server，在 Claude Code（<code>~/.claude.json</code>，带 <code>&quot;type&quot;: &quot;stdio&quot;</code>）、Codex（<code>~/.codex/config.toml</code> 的 TOML 表）、Cursor（<code>~/.cursor/mcp.json</code>，不带 <code>type</code>）里是三种路径、三种形状。而客户端自带的安装命令（如 <code>claude mcp add</code>）只写它自己——每家厂商都不会替竞品维护配置写入。</p>
+</div>
+        </div>
+      </div>
+    </div>
+    <div class="col d-flex">
+      <div class="card op-card h-100 w-100">
+        <div class="card-body">
+          <div class="op-card-icon-wrap">
+            <svg
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+ 
+  stroke-linecap="round"
+  stroke-linejoin="round"
+ 
+ class="outline/terminal-2 svg-inline op-card-icon" height="2.25rem" id="svg-terminal-2" role="img" stroke-width="1.5" width="2.25rem">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M8 9l3 3l-3 3" />
+  <path d="M13 15l3 0" />
+  <path d="M3 6a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2l0 -12" />
+</svg>
+          </div>
+          <h3 class="h5 op-card-title">塌缩成一条本地命令</h3>
+          <div class="op-card-text"><p><code>mcpx add &lt;server&gt;</code> 一条命令：探测你机器上的每个客户端，按各家自己的 schema 写入，逐一握手验证，最后告诉你 <code>3/3 clients ready</code>。单二进制、全程本地、无账号、无云；核心开源、MIT 许可、永不收费。</p>
+</div>
+        </div>
+      </div>
+    </div>
+    <div class="col d-flex">
+      <div class="card op-card h-100 w-100">
+        <div class="card-body">
+          <div class="op-card-icon-wrap">
+            <svg
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+ 
+  stroke-linecap="round"
+  stroke-linejoin="round"
+ 
+ class="outline/shield-check svg-inline op-card-icon" height="2.25rem" id="svg-shield-check" role="img" stroke-width="1.5" width="2.25rem">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+  <path d="M15 19l2 2l4 -4" />
+</svg>
+          </div>
+          <h3 class="h5 op-card-title">安全契约：备份先行 · 幂等 · 写完即验证</h3>
+          <div class="op-card-text"><p>写之前先把原配置复制成时间戳备份；合并的最小单位是单个 server 条目，你手工维护的其它配置键纹丝不动，重复执行是稳定 no-op；写完当场启动 server 跑一次 <code>initialize</code> + <code>tools/list</code> 握手，连不上立刻知道。撤回只需一条 <code>mcpx remove</code>。</p>
+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quickstart" class="op-section op-type-code">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h2 class="op-section-title">快速开始</h2>
+    </div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-9 col-xl-8 op-body op-code"><p>从零到「所有客户端都装上同一个 MCP server 并通过握手验证」，大约两分钟。三种安装方式任选其一，最终都是把一个静态编译的 <code>mcpx</code> 单二进制放进 PATH。</p>
+<h3 id="安装方式一---go-install需要-go-124">安装方式一 - go install（需要 Go 1.24+）</h3>
+
+
+
+<div class="expressive-code">
+  <figure class="frame is-terminal not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">go install github.com/SuperMarioYL/mcpx/cmd/mcpx@latest</span></span></code></pre></div>
+  </figure>
+</div>
+<h3 id="安装方式二---下载预编译二进制">安装方式二 - 下载预编译二进制</h3>
+<p>
+
+<a class="link link--text" href="https://github.com/SuperMarioYL/mcpx/releases" rel="external">GitHub Releases</a> 为每个版本提供 Linux / macOS / Windows × amd64 / arm64 六个平台的压缩包，并附带 <code>checksums.txt</code>（SHA-256）供校验。</p>
+
+
+
+<div class="expressive-code">
+  <figure class="frame is-terminal not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="c1"># 以 macOS Apple Silicon + v0.1.0 为例；请到 Releases 页选择你的平台</span>
+</span></span><span class="line"><span class="cl">curl -LO https://github.com/SuperMarioYL/mcpx/releases/download/v0.1.0/mcpx_0.1.0_darwin_arm64.tar.gz
+</span></span><span class="line"><span class="cl">tar -xzf mcpx_0.1.0_darwin_arm64.tar.gz
+</span></span><span class="line"><span class="cl">sudo mv mcpx /usr/local/bin/
+</span></span><span class="line"><span class="cl">mcpx --version</span></span></code></pre></div>
+  </figure>
+</div>
+<h3 id="安装方式三---源码构建">安装方式三 - 源码构建</h3>
+
+
+
+<div class="expressive-code">
+  <figure class="frame is-terminal not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git clone https://github.com/SuperMarioYL/mcpx.git
+</span></span><span class="line"><span class="cl"><span class="nb">cd</span> mcpx
+</span></span><span class="line"><span class="cl">go build ./cmd/mcpx
+</span></span><span class="line"><span class="cl">./mcpx --version</span></span></code></pre></div>
+  </figure>
+</div>
+<h3 id="跑起来---mcpx-add-filesystem">跑起来 - mcpx add filesystem</h3>
+<p><code>filesystem</code> 是内置目录里的本地文件系统 server（<code>mcpx catalog</code> 可查看全部 8 个）。在一台装了 Claude Code、Claude Desktop 和 Codex 的机器上：</p>
+
+
+
+<div class="expressive-code">
+  <figure class="frame is-terminal not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">mcpx add filesystem</span></span></code></pre></div>
+  </figure>
+</div>
+
+
+
+<div class="expressive-code">
+  <figure class="frame not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">Detected 3 client(s): Claude Code, Claude Desktop, Codex
+</span></span><span class="line"><span class="cl">  · Cursor not detected (no config at /Users/you/.cursor/mcp.json)
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">Installing filesystem (npx -y @modelcontextprotocol/server-filesystem .) into 3 client(s)
+</span></span><span class="line"><span class="cl">Write &#34;filesystem&#34; into 3 client(s)? [y/N] y
+</span></span><span class="line"><span class="cl">  Claude Code      backup → write → merged
+</span></span><span class="line"><span class="cl">                   backup: /Users/you/.claude.json.mcpx.bak.20260704-112634
+</span></span><span class="line"><span class="cl">                   ✓ handshake OK (initialize + tools/list, 12 tools)
+</span></span><span class="line"><span class="cl">  Claude Desktop   backup → write → merged
+</span></span><span class="line"><span class="cl">                   ✓ handshake OK (initialize + tools/list, 12 tools)
+</span></span><span class="line"><span class="cl">  Codex            backup → write → merged
+</span></span><span class="line"><span class="cl">                   ✓ handshake OK (initialize + tools/list, 12 tools)
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">✓ 3/3 clients ready
+</span></span><span class="line"><span class="cl">Restart (or reload) the affected clients to pick up the new server.</span></span></code></pre></div>
+  </figure>
+</div>
+<h3 id="读懂输出">读懂输出</h3>
+<ul>
+<li><strong>探测</strong>——只有配置文件真实存在于磁盘才算 detected；Cursor 没有 <code>~/.cursor/mcp.json</code>，所以被明确标注跳过，mcpx 绝不凭空新建配置去猜写。</li>
+<li><strong>备份 → 写入</strong>——每个客户端先留一份时间戳备份（<code>&lt;配置文件&gt;.mcpx.bak.&lt;时间戳&gt;</code>），再只把这一个条目合并进该客户端自己的 schema，其余键原样保留。</li>
+<li><strong>握手</strong>——以 stdio 子进程启动 server，<code>initialize</code> 与 <code>tools/list</code> 都往返成功才判 OK，并报告工具数。</li>
+<li><strong>幂等</strong>——再跑一遍显示 <code>already up to date (idempotent no-op)</code>：不改文件、不新增备份，但握手重新验证。</li>
+<li><strong>预览与撤回</strong>——任何命令加 <code>--dry-run</code> 只看不写；<code>mcpx remove filesystem</code> 撤回（删除前同样先备份）。</li>
+</ul>
+</div>
+  </div>
+</section>
+
+<section id="how" class="op-section op-type-figure">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h2 class="op-section-title">工作原理</h2>
+    </div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-10 op-media text-center"><p><img src="/assets/atlas-light.svg" alt="mcpx 四步流水线（浅色）" loading="lazy" decoding="async">
+<img src="/assets/atlas-dark.svg" alt="mcpx 四步流水线（深色）" loading="lazy" decoding="async"></p>
+<p><em>一次 <code>mcpx add</code> 在单个进程里跑完四步流水线：<strong>探测</strong>（只认磁盘上真实存在的配置文件，绝不猜写）→ <strong>备份</strong>（时间戳兄弟文件，仅在内容确实将要改变时）→ <strong>幂等合并</strong>（只动单个 server 条目，原子写入）→ <strong>握手验证</strong>（stdio 子进程 + 裸 JSON-RPC，8 秒上限）。单二进制、无常驻服务、不依赖 MCP SDK。</em></p>
+</div>
+  </div>
+</section>
+
+<section id="clients" class="op-section op-type-prose">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h2 class="op-section-title">客户端适配</h2>
+    </div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-9 col-xl-8 op-body"><p>一个 server 在 mcpx 内部是一份与客户端无关的规格（名称 + 启动命令 + 参数 + 环境变量），由内置的客户端适配器翻译成各家自己的 schema 写进去。当前四个适配器：</p>
+<table>
+  <thead>
+      <tr>
+          <th>客户端</th>
+          <th>配置文件</th>
+          <th>格式</th>
+          <th>条目形状</th>
+          <th>探测语义</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Claude Code</td>
+          <td><code>~/.claude.json</code></td>
+          <td>JSON</td>
+          <td><code>mcpServers.&lt;name&gt;</code>，含 <code>&quot;type&quot;: &quot;stdio&quot;</code></td>
+          <td>文件存在即写入</td>
+      </tr>
+      <tr>
+          <td>Claude Desktop</td>
+          <td>macOS：<code>~/Library/Application Support/Claude/claude_desktop_config.json</code><br>Windows：<code>%APPDATA%\Claude\claude_desktop_config.json</code><br>Linux：<code>~/.config/Claude/claude_desktop_config.json</code></td>
+          <td>JSON</td>
+          <td><code>mcpServers.&lt;name&gt;</code>（无 <code>type</code> 字段）</td>
+          <td>文件存在即写入；其它 OS 报告 skipped</td>
+      </tr>
+      <tr>
+          <td>Codex</td>
+          <td><code>~/.codex/config.toml</code></td>
+          <td>TOML</td>
+          <td><code>[mcp_servers.&lt;name&gt;]</code>：<code>command</code> / <code>args</code> / <code>env</code></td>
+          <td>文件存在即写入</td>
+      </tr>
+      <tr>
+          <td>Cursor</td>
+          <td><code>~/.cursor/mcp.json</code></td>
+          <td>JSON</td>
+          <td><code>mcpServers.&lt;name&gt;</code>（无 <code>type</code> 字段）</td>
+          <td>fail-soft：无配置文件则跳过</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="四步各自的语义">四步各自的语义</h3>
+<ul>
+<li><strong>探测是保守的</strong>——逐个解析各客户端在本机的配置路径，只有配置文件真实存在才算 detected；文件不存在报 <code>not detected</code>，路径在当前 OS 上无法解析报 <code>skipped</code> 并给出原因，永远不会成为写入目标。<code>--clients</code> 可限定范围（如 <code>--clients claude-code,codex</code>）。</li>
+<li><strong>备份只在将要改动时发生</strong>——原配置完整复制为同目录时间戳文件 <code>&lt;配置文件&gt;.mcpx.bak.&lt;YYYYMMDD-HHMMSS&gt;</code>；<code>remove</code> 删除前同样先备份；幂等 no-op 与 <code>--dry-run</code> 都不产生备份。</li>
+<li><strong>合并只动一条</strong>——JSON 客户端按 key-path 只设置 <code>mcpServers.&lt;name&gt;</code> 这一个键，写入前做语义化比较（键序、空白差异不算变化），重复执行是稳定 no-op；TOML 客户端（Codex）解析整个 <code>config.toml</code>、只替换 <code>[mcp_servers.&lt;name&gt;]</code> 一张表再序列化写回，其余表的数据全部保留（注释与手工排版不保留）。落盘一律原子写入：先写同目录临时文件再 rename，中途崩溃也不会留下半截配置。</li>
+<li><strong>握手是第一等公民</strong>——写完就把 server 当作 stdio 子进程拉起来，用裸 JSON-RPC 依次发 <code>initialize</code>、<code>notifications/initialized</code>、<code>tools/list</code>，8 秒超时。<code>✓ OK</code> 表示两个请求都往返成功；<code>! WARN</code> 表示超时——条目保留、不回滚（server 首跑时 <code>npx</code>/<code>uvx</code> 拉包可能就超过 8 秒，超时不等于配置错）；<code>✗ FAIL</code> 逐客户端如实报告原因。握手直接基于 <code>os/exec</code> + 标准库 JSON，不引入任何 MCP SDK。</li>
+</ul>
+<h3 id="同一条目在不同客户端里的形状">同一条目在不同客户端里的形状</h3>
+<p>同一条 <code>mcpx add filesystem</code>，在 Claude Code（JSON）里是：</p>
+
+
+
+<div class="expressive-code">
+  <figure class="frame not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nt">&#34;mcpServers&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;filesystem&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;type&#34;</span><span class="p">:</span> <span class="s2">&#34;stdio&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;command&#34;</span><span class="p">:</span> <span class="s2">&#34;npx&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;args&#34;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&#34;-y&#34;</span><span class="p">,</span> <span class="s2">&#34;@modelcontextprotocol/server-filesystem&#34;</span><span class="p">,</span> <span class="s2">&#34;.&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;env&#34;</span><span class="p">:</span> <span class="p">{}</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">  <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span></span></span></code></pre></div>
+  </figure>
+</div>
+<p>在 Codex（TOML）里是：</p>
+
+
+
+<div class="expressive-code">
+  <figure class="frame not-content">
+  <figcaption class="header">
+    <span class="title"></span>
+  </figcaption>
+  <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">mcp_servers</span><span class="p">.</span><span class="nx">filesystem</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="nx">command</span> <span class="p">=</span> <span class="s2">&#34;npx&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="nx">args</span> <span class="p">=</span> <span class="p">[</span><span class="s2">&#34;-y&#34;</span><span class="p">,</span> <span class="s2">&#34;@modelcontextprotocol/server-filesystem&#34;</span><span class="p">,</span> <span class="s2">&#34;.&#34;</span><span class="p">]</span></span></span></code></pre></div>
+  </figure>
+</div>
+<p>（<code>env</code> 表仅在通过 <code>--env</code> 提供了环境变量时写入；Claude Desktop 与 Cursor 的 JSON 形状与 Claude Code 相同但不含 <code>type</code> 字段。）</p>
+</div>
+  </div>
+</section>
+
+<section id="faq" class="op-section op-type-faq">
+  <div class="row justify-content-center">
+    <div class="col-lg-12 text-center">
+      <h2 class="op-section-title">常见问题</h2>
+    </div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-9 col-xl-8">
+      <div class="accordion op-faq" id="op-faq-faq">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-0" aria-expanded="false" aria-controls="op-faq-faq-0">
+              mcpx 会弄坏我现有的配置吗？
+            </button>
+          </h3>
+          <div id="op-faq-faq-0" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>不会，这是整个工具的第一设计约束。三重保护：<strong>写之前</strong>先把原文件完整复制成时间戳备份；<strong>写的时候</strong>只合并 <code>mcpServers.&lt;name&gt;</code>（或 TOML 的 <code>[mcp_servers.&lt;name&gt;]</code>）这一个条目，其余键与其它 server 条目原样保留；<strong>落盘时</strong>采用原子写入（先写同目录临时文件再 rename 覆盖），即使中途崩溃也不会留下半截配置文件。唯一的已知例外：Codex 的 <code>config.toml</code> 走「解析后重新序列化」，所有表和值都会保留，但 TOML 文件里的注释和手工排版不保留。</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-1" aria-expanded="false" aria-controls="op-faq-faq-1">
+              备份放在哪里？长什么样？
+            </button>
+          </h3>
+          <div id="op-faq-faq-1" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>备份是配置文件的同目录兄弟文件，命名为 <code>&lt;配置文件&gt;.mcpx.bak.&lt;YYYYMMDD-HHMMSS&gt;</code>，例如 <code>~/.claude.json.mcpx.bak.20260704-112634</code>。<code>add</code> 和 <code>remove</code> 在每次真正修改文件前都会各留一份。mcpx 不会自动清理备份——要恢复，把备份文件复制回原名即可。</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-2" aria-expanded="false" aria-controls="op-faq-faq-2">
+              「幂等」具体是什么语义？
+            </button>
+          </h3>
+          <div id="op-faq-faq-2" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>同一条 <code>mcpx add</code> 跑两遍，第二遍是稳定 no-op：mcpx 对写入前后的配置做语义化比较（键顺序、空白差异不算变化），内容相同就不写文件、不产生新备份，输出显示 <code>already up to date (idempotent no-op)</code>。但握手仍会重新跑——所以重复 <code>add</code> 也可以当作「重新验证连接」来用。</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-3" aria-expanded="false" aria-controls="op-faq-faq-3">
+              握手失败会怎样？会回滚我的配置吗？
+            </button>
+          </h3>
+          <div id="op-faq-faq-3" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>不会自动回滚，这是有意的 fail-soft 设计。三种握手结果：<code>✓ OK</code>——<code>initialize</code> 与 <code>tools/list</code> 都在 8 秒内往返成功；<code>! WARN</code>——握手超时，条目保留、不回滚（server 首跑时 <code>npx</code>/<code>uvx</code> 拉包可能就超过 8 秒，超时不等于配置错误）；<code>✗ FAIL</code>——进程无法启动或协议错误，逐客户端如实报告原因。无论哪种结果，写入本身已经完成且有备份。想撤掉就 <code>mcpx remove &lt;server&gt;</code>，或从备份恢复。</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-4" aria-expanded="false" aria-controls="op-faq-faq-4">
+              支持哪些客户端？没检测到我的客户端怎么办？
+            </button>
+          </h3>
+          <div id="op-faq-faq-4" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>当前四个适配器：Claude Code（<code>~/.claude.json</code>）、Claude Desktop（macOS / Windows / Linux 各自的 <code>claude_desktop_config.json</code> 路径）、Codex（<code>~/.codex/config.toml</code>）、Cursor（<code>~/.cursor/mcp.json</code>）。探测是保守的：<strong>配置文件存在于磁盘才算检测到</strong>。文件不存在时 mcpx 会打印 <code>not detected (no config at ...)</code> 并跳过——它绝不会替一个可能根本没安装的客户端凭空创建配置。可以用 <code>--clients</code> 显式限定操作范围。</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-5" aria-expanded="false" aria-controls="op-faq-faq-5">
+              mcpx 会安装 server 的依赖包吗？
+            </button>
+          </h3>
+          <div id="op-faq-faq-5" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>不会。mcpx 写入的是<strong>启动配置</strong>（命令 + 参数 + 环境变量），不下载、不安装任何 server 的二进制或包。内置目录里的 server 用 <code>npx</code> / <code>uvx</code> 启动，这两个运行器会在 server 首次运行时自行拉取对应的包。</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-6" aria-expanded="false" aria-controls="op-faq-faq-6">
+              mcpx 需要账号吗？会联网吗？
+            </button>
+          </h3>
+          <div id="op-faq-faq-6" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p>不需要账号，mcpx 自身也不发起任何网络请求——探测、备份、写入都是纯本地文件操作，握手是在本机以 stdio 子进程方式与 server 通信。（注意：被测的 server 本身可能联网，例如 <code>npx</code> 首次运行时下载包，那是 server 运行器的行为，不是 mcpx 的。）</p>
+</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#op-faq-faq-7" aria-expanded="false" aria-controls="op-faq-faq-7">
+              通过 &ndash;env 传的密钥安全吗？
+            </button>
+          </h3>
+          <div id="op-faq-faq-7" class="accordion-collapse collapse" data-bs-parent="#op-faq-faq">
+            <div class="accordion-body"><p><code>--env K=V</code> 的值会以<strong>明文</strong>写进各客户端的配置文件（这与你手工配置 MCP server 时完全一致，是各客户端配置格式本身的约定），并在握手时注入 server 进程。请像对待客户端配置文件一样对待这些值：不要把含密钥的配置文件提交进版本库。</p>
+</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</div>
+
+
+      
+      </div>
+    </div>
+    
+<div class="d-flex justify-content-start">
+  <div class="bg-dots"></div>
+</div>
+
+    
+    <footer class="footer text-muted">
+  <div class="container-lg">
+    <div class="row">
+      <div class="col-lg-8 text-lg-start">
+        <ul class="list-inline">
+          
+        </ul>
+      </div>
+      <div class="col-lg-8 text-lg-end">
+        <ul class="list-inline">
+          <li class="list-inline-item"><a class="text-muted" href="https://github.com/SuperMarioYL/mcpx">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <script async
+  src="/js/bootstrap.e4fcad8bd36ade79b65b328fc7b4e4cb8b08dc4771748ede1ef7f51143e7e80e.js"
+  integrity="sha256-5Pyti9Nq3nm2WzKPx7Tky4sI3EdxdI7eHvf1EUPn6A4=">
+</script>
+
+
+<script async
+  src="/js/app.bcecfde5703b56c7ea40c3f74450ecae5ca4bfa0970e608bc5edf66eeb79ad27.js"
+  integrity="sha256-vOz95XA7VsfqQMP3RFDsrlykv6CXDmCLxe32but5rSc=">
+</script>
+
+<script async
+  src="/js/flexsearch.113b7edaabeb04644a4b0da964854226f135a5e10d3341884f25bd0ad1ee4def.js"
+  integrity="sha256-ETt&#43;2qvrBGRKSw2pZIVCJvE1peENM0GITyW9CtHuTe8=">
+</script>
+<script async
+  src="/js/search-modal.96e662d8f691fe25c859a3437074b485f2d7bed0bca612725028c6cf4322e2f2.js"
+  integrity="sha256-luZi2PaR/iXIWaNDcHS0hfLXvtC8phJyUCjGz0Mi4vI=">
+</script>
+
+
+    
+  </body>
+</html>
